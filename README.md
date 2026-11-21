@@ -1,6 +1,6 @@
 # molowStyle 🛍️
 
-Tienda de ropa streetwear destinada a los mejores.
+Tienda de ropa streetwear destinada a los mejores
 
 🔗 **Demo en vivo:** (https://milixlamara.github.io/molowstyle-web/)
 
